@@ -192,4 +192,4 @@ The full TraceLogic Base expands this into a complete system for building and de
 
 ## License
 
-MIT License
+[LICENSE](./LICENSE)

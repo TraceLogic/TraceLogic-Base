@@ -1,21 +1,66 @@
-MIT License
+TraceLogic
+Base - C/C++ Project Starter Kit
+Free License
 
-Copyright (c) 2026 TraceLogic
+Copyright (c) 2026 KCM Embedded Ltd. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This product is branded as TraceLogic and is a product of KCM Embedded Ltd.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Grant of License
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Subject to the terms of this license, KCM Embedded Ltd grants the user a limited,
+non-exclusive, non-transferable, revocable license to use this software for:
+
+- personal learning
+- evaluation
+- non-commercial internal experimentation
+
+2. Permitted Use
+
+The user may:
+
+- download and use the software for personal or evaluation purposes
+- study and modify the software for private use
+- use the software to assess whether to purchase a commercial license
+
+3. Restrictions
+
+The user may not:
+
+- use the software in commercial work or paid client work
+- use the software in any revenue-generating project
+- redistribute, share, sublicense, publish, or resell the software
+- distribute modified versions of the software
+- include the software, in whole or in part, in any template, boilerplate,
+  starter kit, framework, course, bundle, or derivative product for sale or free distribution
+- remove copyright notices or license notices
+
+4. Ownership
+
+This software is licensed, not sold.
+All intellectual property rights, title, and interest in the software remain the
+exclusive property of KCM Embedded Ltd.
+
+5. No Warranty
+
+The software is provided "as is", without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a
+particular purpose, and non-infringement.
+
+6. Limitation of Liability
+
+To the maximum extent permitted by law, KCM Embedded Ltd shall not be liable for
+any claim, damages, or other liability, whether in contract, tort, or otherwise,
+arising from or in connection with the software or the use of the software.
+
+7. Termination
+
+This license terminates automatically if the user breaches any term of this license.
+Upon termination, the user must cease all use of the software and delete all copies.
+
+8. Contact
+
+For commercial licensing, team licensing, or enterprise licensing, contact:
+
+KCM Embedded Ltd
+info@kcm-embedded.com
