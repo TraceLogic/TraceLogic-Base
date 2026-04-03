@@ -1,195 +1,153 @@
-# TraceLogic Base — Free Edition
+# TraceLogic Base
 
-A clean, minimal C/C++ project foundation designed to help you structure code properly, test it, and get up and running quickly.
+**Build clean, production-ready C/C++ projects — without rebuilding your setup every time**
 
-This is the **free version** of the TraceLogic Base — built to demonstrate the core architecture and workflow used in professional embedded projects.
+---
+
+⭐ If this saves you time, get the full version:  
+👉 [Get TraceLogic Base Pro](https://tracelogic.gumroad.com/l/kkzff)
+
+---
+
+## Overview
+
+Starting a new C or C++ project usually means:
+
+- rebuilding folder structures  
+- rewriting CMake  
+- adding tests too late  
+- inconsistent tooling  
+- missing documentation  
+
+This leads to messy codebases and slower development.
+
+TraceLogic Base gives you a **clean, modular foundation** so you can start building immediately.
+
+---
+
+## Get Started
+
+```bash
+cmake -S . -B build
+cmake --build build
+./build/basic_app
+ctest --test-dir build --output-on-failure
+```
+
+That’s it — no setup overhead.
+
+---
+
+## What This Includes (Free Version)
+
+- Modular project structure  
+- Clean separation of concerns (applications, modules, interfaces)  
+- Working CMake build system  
+- Example application  
+- Scalable architecture foundation  
+
+---
+
+## Project Structure
+
+```text
+examples/       executable entry points  
+include/        core logic headers
+interfaces/     abstractions  
+src/            core logic sources
+tests/          test structure (basic in free version)  
+docs/           project documentation  
+cmake/          build modules   
+```
 
 ---
 
 ## Why This Exists
 
-Most C/C++ projects start messy:
+Every project starts from scratch.
 
-- unclear structure
-- tightly coupled code
-- no testing strategy
-- difficult to scale
+That repetition leads to:
 
-This Base gives you a **simple, modular foundation** that you can actually build on.
+- wasted time  
+- inconsistent structure  
+- poor test coverage  
+- technical debt early  
 
----
-
-## What You Get
-
-### Clean Project Structure
-
-```text
-base-free/
-├── CMakeLists.txt
-├── include/
-├── src/
-├── interfaces/
-├── mocks/
-├── tests/
-├── examples/
-```
-
-- clear separation of concerns
-- modular design from day one
-- easy to extend
+This starter kit removes that friction.
 
 ---
 
-### Modular Design (Done Properly)
+## Upgrade to Full Version
 
-Includes example modules that demonstrate:
+The full version turns this into a **complete engineering system**:
 
-- separation of interface and implementation
-- dependency injection using abstract interfaces
-- decoupled, testable components
+- Built-in testing setup (Catch2)
+- Tooling integration (formatting, static analysis, sanitizers)
+- Documentation templates (requirements, design, testing, feature mapping)
+- Developer workflow scripts (build, test, run)
+- Architecture examples (interfaces, dependency injection)
 
----
-
-### Example Components
-
-#### TextFormatter
-
-- simple, self-contained module
-- clean public API
-- no external dependencies
-
-#### MessageProcessor
-
-- depends on an abstract logger interface
-- demonstrates dependency injection
-- designed for testability
-
-#### ILogger
-
-- minimal interface contract
-- decouples implementation from usage
-
-#### MockLogger
-
-- used in unit tests
-- captures and verifies behaviour
+👉 Get it here:  
+https://tracelogic.gumroad.com/l/kkzff
 
 ---
 
-### Testing (Catch2)
+## Free vs Full Version
 
-- basic unit tests included
-- simple integration test
-- demonstrates how to test modular code
-
----
-
-### Build System (CMake)
-
-```bash
-cmake -S . -B build
-cmake --build build
-```
+| Feature | Free | Full |
+|--------|------|------|
+| Project Structure | ✅ | ✅ |
+| Build System | ✅ | ✅ |
+| Example Application | ✅ | ✅ |
+| Testing Setup | ❌ | ✅ |
+| Tooling Integration | ❌ | ✅ |
+| Documentation Templates | ❌ | ✅ |
+| Workflow Scripts | ❌ | ✅ |
+| Architecture Examples | ❌ | ✅ |
 
 ---
 
-### Run the Example
+## Who This Is For
 
-```bash
-./build/basic_app
-```
-
----
-
-### Run Tests
-
-```bash
-ctest --test-dir build --output-on-failure
-```
+- C/C++ developers building real systems  
+- embedded engineers  
+- contractors and consultants  
+- developers who want a reusable, professional starting point  
 
 ---
 
-## What This Is Good For
+## Who This Is Not For
 
-- learning how to structure C/C++ projects
-- experimenting with modular design
-- starting small personal or prototype projects
-
----
-
-## What’s Missing (And Why)
-
-This is a **minimal foundation**, not a full production system.
-
-It does NOT include:
-
-- structured requirements or design documentation
-- DOCX / PDF document generation
-- traceability between requirements, code, and tests
-- advanced testing structure
-- static analysis or sanitiser integration
-- developer workflow scripts
-
-If you’ve ever:
-
-- had to write documentation from scratch
-- struggled to link requirements to tests
-- needed to deliver something “client-ready”
-
-that’s exactly what the full version solves.
+- beginners learning C/C++  
+- full frameworks  
+- GUI tools  
 
 ---
 
-## Upgrade to Pro
+## If This Saves You Time
 
-The **TraceLogic Pro Edition** turns this into a **professional delivery system**.
-
-### With Pro, you can -
-
-- generate **client-ready DOCX and PDF documentation**
-- use a **DO-178-style documentation template**
-- map **features → requirements → code → tests**
-- structure your project for **real-world delivery**
-- save hours (or days) of engineering time
-
----
-
-## Free vs Pro
-
-| Capability               | Free  | Pro  |
-| ------------------------ | ----- | ---- |
-| Project Structure        | ✅    | ✅   |
-| Example Modules          | ✅    | ✅   |
-| Basic Testing            | ✅    | ✅   |
-| Structured Documentation | ❌    | ✅   |
-| DOCX / PDF Export        | ❌    | ✅   |
-| Traceability System      | ❌    | ✅   |
-| Advanced Tooling         | ❌    | ✅   |
-
----
-
-## Intended Use
-
-Use this repository if you want:
-
-- a clean starting point
-- a better way to structure your code
-- a minimal but solid foundation
-
-Upgrade if you need:
-
-- professional documentation
-- traceability
-- production-ready delivery
+If this saves even a few hours on your next project, it pays for itself immediately.
 
 ---
 
 ## Full Version
 
-The full TraceLogic Base expands this into a complete system for building and delivering embedded software professionally.
+👉 https://tracelogic.gumroad.com/l/kkzff
 
 ---
 
 ## License
 
-[LICENSE](./LICENSE)
+See [LICENSE.txt](./LICENSE.txt)
+
+---
+
+## Final Note
+
+This is not just a template.
+
+It’s a **professional C/C++ project foundation** designed for clean, testable, and maintainable systems.
+
+---
+
+⭐ If this project helps you, consider upgrading.
