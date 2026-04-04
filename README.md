@@ -30,7 +30,7 @@ TraceLogic Base gives you a **clean, modular foundation** so you can start build
 ```bash
 cmake -S . -B build
 cmake --build build
-./build/basic_app
+./build/bin/basic_app
 ctest --test-dir build --output-on-failure
 ```
 
@@ -51,13 +51,12 @@ That’s it — no setup overhead.
 ## Project Structure
 
 ```text
-examples/       executable entry points  
-include/        core logic headers
-interfaces/     abstractions  
-src/            core logic sources
-tests/          test structure (basic in free version)  
-docs/           project documentation  
-cmake/          build modules   
+applications/   executable entry points
+cmake/          reusable CMake modules
+interfaces/     abstractions and contracts
+mocks/          test doubles
+modules/        core logic organised by feature
+tests/          unit and integration tests
 ```
 
 ---
@@ -81,29 +80,29 @@ This starter kit removes that friction.
 
 The full version turns this into a **complete engineering system**:
 
-- Built-in testing setup (Catch2)
+- Built-in testing setup (Catch2 in Offline use)
 - Tooling integration (formatting, static analysis, sanitizers)
 - Documentation templates (requirements, design, testing, feature mapping)
 - Developer workflow scripts (build, test, run)
 - Architecture examples (interfaces, dependency injection)
 
 👉 Get it here:  
-https://tracelogic.gumroad.com/l/kkzff
+[https://tracelogic.gumroad.com/l/kkzff](https://tracelogic.gumroad.com/l/kkzff)
 
 ---
 
 ## Free vs Full Version
 
-| Feature | Free | Full |
-|--------|------|------|
-| Project Structure | ✅ | ✅ |
-| Build System | ✅ | ✅ |
-| Example Application | ✅ | ✅ |
-| Testing Setup | ❌ | ✅ |
-| Tooling Integration | ❌ | ✅ |
-| Documentation Templates | ❌ | ✅ |
-| Workflow Scripts | ❌ | ✅ |
-| Architecture Examples | ❌ | ✅ |
+| Feature                 | Free | Full |
+| ----------------------- | ---- | ---- |
+| Project Structure       | ✅   | ✅   |
+| Build System            | ✅   | ✅   |
+| Example Application     | ✅   | ✅   |
+| Testing Setup           | ❌   | ✅   |
+| Tooling Integration     | ❌   | ✅   |
+| Documentation Templates | ❌   | ✅   |
+| Workflow Scripts        | ❌   | ✅   |
+| Architecture Examples   | ❌   | ✅   |
 
 ---
 
@@ -132,7 +131,7 @@ If this saves even a few hours on your next project, it pays for itself immediat
 
 ## Full Version
 
-👉 https://tracelogic.gumroad.com/l/kkzff
+👉 [https://tracelogic.gumroad.com/l/kkzff](https://tracelogic.gumroad.com/l/kkzff)
 
 ---
 

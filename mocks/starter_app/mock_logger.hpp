@@ -3,9 +3,9 @@
 #include <string>
 #include <vector>
 
-#include "starterkit/logger.hpp"
+#include "starter_app/logger.hpp"
 
-namespace starterkit {
+namespace starter_app {
 
 class MockLogger : public ILogger {
 public:
@@ -17,4 +17,4 @@ public:
     std::vector<std::string> messages;
 };
 
-} // namespace starterkit
+} // namespace starter_app

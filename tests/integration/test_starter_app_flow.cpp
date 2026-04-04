@@ -1,14 +1,14 @@
 #include <catch2/catch_test_macros.hpp>
 
-#include "starterkit/text_formatter/text_formatter.hpp"
-#include "starterkit/message_processor/message_processor.hpp"
-#include "starterkit/mock_logger.hpp"
+#include "message_processor.hpp"
+#include "starter_app/mock_logger.hpp"
+#include "text_formatter.hpp"
 
 TEST_CASE("Starter kit flow formats, processes, and logs correctly", "[integration]")
 {
-    starterkit::text_formatter::TextFormatter formatter;
-    starterkit::MockLogger logger;
-    starterkit::message_processor::MessageProcessor processor(logger);
+    starter_app::text_formatter::TextFormatter formatter;
+    starter_app::MockLogger logger;
+    starter_app::message_processor::MessageProcessor processor(logger);
 
     const std::string formatted = formatter.format("hello");
     const std::string output = processor.process(formatted);
@@ -22,9 +22,9 @@ TEST_CASE("Starter kit flow formats, processes, and logs correctly", "[integrati
 
 TEST_CASE("Starter kit flow handles empty input", "[integration]")
 {
-    starterkit::text_formatter::TextFormatter formatter;
-    starterkit::MockLogger logger;
-    starterkit::message_processor::MessageProcessor processor(logger);
+    starter_app::text_formatter::TextFormatter formatter;
+    starter_app::MockLogger logger;
+    starter_app::message_processor::MessageProcessor processor(logger);
 
     const std::string formatted = formatter.format("");
     const std::string output = processor.process(formatted);
