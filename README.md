@@ -1,137 +1,136 @@
-# TraceLogic Base
+# Stop Rebuilding C/C++ Projects From Scratch
 
-**Build clean, production-ready C/C++ projects — without rebuilding your setup every time**
-
----
-
-⭐ If this saves you time, get the full version:  
-👉 [Get TraceLogic Base Pro](https://tracelogic.gumroad.com/l/kkzff)
+A clean, modular C/C++ project foundation with working builds, basic tests, and scalable structure — ready in minutes.
 
 ---
 
-## Overview
+## The Problem
 
-Starting a new C or C++ project usually means:
+Every new project starts the same:
 
-- rebuilding folder structures  
-- rewriting CMake  
-- adding tests too late  
-- inconsistent tooling  
-- missing documentation  
+* rebuilding CMake setups
+* inconsistent folder structures
+* tests added too late (or never)
+* no clear architecture
 
-This leads to messy codebases and slower development.
-
-TraceLogic Base gives you a **clean, modular foundation** so you can start building immediately.
+It slows you down every time.
 
 ---
 
-## Get Started
+## The Solution
 
-```bash
-cmake -S . -B build
-cmake --build build
-./build/bin/basic_app
-ctest --test-dir build --output-on-failure
-```
+![folder structure](./images/folder-structure.png)
+![cmake build](./images/cmake-build.png)
+![example application](./images/example-application.png)
+![tests](./images/tests.png)
 
-That’s it — no setup overhead.
+**TraceLogic Base** gives you a structured starting point:
+
+* modular architecture
+* working CMake build
+* example application
+* basic test setup
+
+Clone → build → start building properly.
 
 ---
 
-## What This Includes (Free Version)
+👉 Get the full production-ready version:
 
-- Modular project structure  
-- Clean separation of concerns (applications, modules, interfaces)  
-- Working CMake build system  
-- Example application  
-- Scalable architecture foundation  
+[https://tracelogic.gumroad.com/l/kkzff](https://tracelogic.gumroad.com/l/kkzff)
 
 ---
 
 ## Project Structure
 
 ```text
-applications/   executable entry points
-cmake/          reusable CMake modules
-interfaces/     abstractions and contracts
-mocks/          test doubles
-modules/        core logic organised by feature
-tests/          unit and integration tests
+applications/
+cmake/
+interfaces/
+mocks/
+modules/
+tests/
 ```
+
+---
+
+## What You Get (Free Version)
+
+* clean project structure aligned with real-world projects
+* example application (`applications/starter_app`)
+* modular components (`modules/`)
+* interface-based design (`interfaces/`)
+* basic test setup (`tests/`)
+* minimal CMake configuration
+
+---
+
+## What This Enables
+
+* start projects faster
+* enforce consistent structure
+* write testable code from the start
+* scale without rewriting your foundation
+
+---
+
+## Free vs Pro
+
+| Feature                     | Free | Pro |
+| --------------------------- | ---- | --- |
+| Project structure           | ✅   | ✅  |
+| Basic tests                 | ✅   | ✅  |
+| Example application         | ✅   | ✅  |
+| Modular architecture        | ✅   | ✅  |
+| Advanced CMake tooling      | ❌   | ✅  |
+| Developer scripts           | ❌   | ✅  |
+| Documentation system        | ❌   | ✅  |
+| Feature mapping system      | ❌   | ✅  |
+| Integrated third-party deps | ❌   | ✅  |
+| Full testing workflow       | ❌   | ✅  |
+
+---
+
+## Want the Full System?
+
+The Pro version expands this into a complete development system:
+
+* advanced CMake tooling (clang-tidy, sanitizers, formatting)
+* structured developer workflows and scripts
+* documentation templates (requirements, design, testing)
+* full testing system with better structure and coverage
+* integrated dependencies for offline use
+
+👉 Get it here:
+[https://tracelogic.gumroad.com/l/kkzff](https://tracelogic.gumroad.com/l/kkzff)
 
 ---
 
 ## Why This Exists
 
-Every project starts from scratch.
+After rebuilding the same setup across multiple projects, I wanted a repeatable system that enforces good practices from day one.
 
-That repetition leads to:
-
-- wasted time  
-- inconsistent structure  
-- poor test coverage  
-- technical debt early  
-
-This starter kit removes that friction.
-
----
-
-## Upgrade to Full Version
-
-The full version turns this into a **complete engineering system**:
-
-- Built-in testing setup (Catch2 in Offline use)
-- Tooling integration (formatting, static analysis, sanitizers)
-- Documentation templates (requirements, design, testing, feature mapping)
-- Developer workflow scripts (build, test, run)
-- Architecture examples (interfaces, dependency injection)
-
-👉 Get it here:  
-[https://tracelogic.gumroad.com/l/kkzff](https://tracelogic.gumroad.com/l/kkzff)
-
----
-
-## Free vs Full Version
-
-| Feature                 | Free | Full |
-| ----------------------- | ---- | ---- |
-| Project Structure       | ✅   | ✅   |
-| Build System            | ✅   | ✅   |
-| Example Application     | ✅   | ✅   |
-| Testing Setup           | ❌   | ✅   |
-| Tooling Integration     | ❌   | ✅   |
-| Documentation Templates | ❌   | ✅   |
-| Workflow Scripts        | ❌   | ✅   |
-| Architecture Examples   | ❌   | ✅   |
+This is the foundation I use.
 
 ---
 
 ## Who This Is For
 
-- C/C++ developers building real systems  
-- embedded engineers  
-- contractors and consultants  
-- developers who want a reusable, professional starting point  
+* Embedded engineers
+* C/C++ developers
+* Contractors building multiple projects
+* Anyone tired of messy project setups
 
 ---
 
-## Who This Is Not For
+## Getting Started
 
-- beginners learning C/C++  
-- full frameworks  
-- GUI tools  
-
----
-
-## If This Saves You Time
-
-If this saves even a few hours on your next project, it pays for itself immediately.
-
----
-
-## Full Version
-
-👉 [https://tracelogic.gumroad.com/l/kkzff](https://tracelogic.gumroad.com/l/kkzff)
+```bash
+cmake -S . -B build
+cmake --build build
+./build/bin/starter_app
+ctest --test-dir build --output-on-failure
+```
 
 ---
 
@@ -141,12 +140,6 @@ See [LICENSE.txt](./LICENSE.txt)
 
 ---
 
-## Final Note
+## Disclaimer
 
-This is not just a template.
-
-It’s a **professional C/C++ project foundation** designed for clean, testable, and maintainable systems.
-
----
-
-⭐ If this project helps you, consider upgrading.
+This project is an original work and is not derived from any proprietary or employer-owned systems.
